@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fsck:*)",
+      "Bash(git remote:*)",
+      "Bash(git gc:*)",
+      "Bash(git push:*)",
+      "Bash(git cat-file:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
